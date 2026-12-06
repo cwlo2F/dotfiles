@@ -128,3 +128,7 @@ export SDKMAN_DIR="$HOME/.sdkman"
 # This section can be safely removed at any time if needed.
 [[ ! -r '/Users/kisoo/.opam/opam-init/init.zsh' ]] || source '/Users/kisoo/.opam/opam-init/init.zsh' > /dev/null 2> /dev/null
 # END opam configuration
+
+if [[ -r "$HOME/.local/bin/env" ]]; then
+  source "$HOME/.local/bin/env"
+fi
